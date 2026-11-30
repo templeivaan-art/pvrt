@@ -1,0 +1,7367 @@
+{
+  "schema_version": "1.1",
+  "generated": "2026-11-30",
+  "note": "All procedural assets are provisional placeholders (not AI-generated). Replace assets via this file.",
+  "feature_space": [
+    {
+      "id": "category",
+      "values": [
+        "animal",
+        "vehicle"
+      ],
+      "decodable": true,
+      "transformable": false,
+      "status": "active"
+    },
+    {
+      "id": "color",
+      "values": [
+        "red",
+        "blue"
+      ],
+      "decodable": true,
+      "transformable": true,
+      "status": "active"
+    },
+    {
+      "id": "orientation",
+      "values": [
+        "left",
+        "right",
+        "na"
+      ],
+      "decodable": true,
+      "transformable": true,
+      "status": "active"
+    },
+    {
+      "id": "size",
+      "values": [
+        "normal",
+        "large"
+      ],
+      "decodable": false,
+      "transformable": true,
+      "status": "active"
+    },
+    {
+      "id": "texture",
+      "values": [
+        "plain",
+        "spots"
+      ],
+      "decodable": false,
+      "transformable": true,
+      "status": "active"
+    },
+    {
+      "id": "element",
+      "values": [
+        "none",
+        "wings",
+        "balloons"
+      ],
+      "decodable": false,
+      "transformable": true,
+      "status": "active"
+    },
+    {
+      "id": "context",
+      "values": [
+        "neutral",
+        "night-city",
+        "leaf-night-rain",
+        "day-meadow"
+      ],
+      "decodable": false,
+      "transformable": true,
+      "status": "active"
+    },
+    {
+      "id": "shape",
+      "values": [],
+      "decodable": false,
+      "transformable": false,
+      "status": "reserved"
+    },
+    {
+      "id": "perspective",
+      "values": [
+        "side",
+        "top",
+        "front"
+      ],
+      "decodable": false,
+      "transformable": false,
+      "status": "reserved"
+    },
+    {
+      "id": "position",
+      "values": [],
+      "decodable": false,
+      "transformable": false,
+      "status": "reserved"
+    },
+    {
+      "id": "spatial_relation",
+      "values": [],
+      "decodable": false,
+      "transformable": false,
+      "status": "reserved"
+    }
+  ],
+  "identity_sets": [
+    {
+      "id": "S1",
+      "identities": [
+        "truck",
+        "frog"
+      ]
+    },
+    {
+      "id": "S2",
+      "identities": [
+        "bus",
+        "turtle"
+      ]
+    },
+    {
+      "id": "S3",
+      "identities": [
+        "tractor",
+        "rabbit"
+      ]
+    },
+    {
+      "id": "S4",
+      "identities": [
+        "van",
+        "elephant"
+      ]
+    }
+  ],
+  "bridge_identities": [
+    "locomotive",
+    "snail"
+  ],
+  "images": [
+    {
+      "id": "C_car_red_left",
+      "tier": "controlled",
+      "identity": "car",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "car",
+          "color": "red",
+          "orientation": "left"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_car_red_right",
+      "tier": "controlled",
+      "identity": "car",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "car",
+          "color": "red",
+          "orientation": "right"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_car_blue_left",
+      "tier": "controlled",
+      "identity": "car",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "car",
+          "color": "blue",
+          "orientation": "left"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_car_blue_right",
+      "tier": "controlled",
+      "identity": "car",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "car",
+          "color": "blue",
+          "orientation": "right"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_plane_red_left",
+      "tier": "controlled",
+      "identity": "plane",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "plane",
+          "color": "red",
+          "orientation": "left"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_plane_red_right",
+      "tier": "controlled",
+      "identity": "plane",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "plane",
+          "color": "red",
+          "orientation": "right"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_plane_blue_left",
+      "tier": "controlled",
+      "identity": "plane",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "plane",
+          "color": "blue",
+          "orientation": "left"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_plane_blue_right",
+      "tier": "controlled",
+      "identity": "plane",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "plane",
+          "color": "blue",
+          "orientation": "right"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_bird_red_left",
+      "tier": "controlled",
+      "identity": "bird",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "bird",
+          "color": "red",
+          "orientation": "left"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_bird_red_right",
+      "tier": "controlled",
+      "identity": "bird",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "bird",
+          "color": "red",
+          "orientation": "right"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_bird_blue_left",
+      "tier": "controlled",
+      "identity": "bird",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "bird",
+          "color": "blue",
+          "orientation": "left"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_bird_blue_right",
+      "tier": "controlled",
+      "identity": "bird",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "bird",
+          "color": "blue",
+          "orientation": "right"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_fish_red_left",
+      "tier": "controlled",
+      "identity": "fish",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "fish",
+          "color": "red",
+          "orientation": "left"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_fish_red_right",
+      "tier": "controlled",
+      "identity": "fish",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "fish",
+          "color": "red",
+          "orientation": "right"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_fish_blue_left",
+      "tier": "controlled",
+      "identity": "fish",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "fish",
+          "color": "blue",
+          "orientation": "left"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "C_fish_blue_right",
+      "tier": "controlled",
+      "identity": "fish",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "controlled",
+        "params": {
+          "identity": "fish",
+          "color": "blue",
+          "orientation": "right"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_red_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_red_left_large_plain_v0",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_blue_left_large_plain_v0",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_red_right_large_plain_v0",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_red_left_large_plain_v1",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_blue_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_red_right_large_spots_v0",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_blue_right_large_spots_v0",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_red_left_large_spots_v0",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_red_right_large_spots_v1",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_red_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_truck_blue_left_night-city_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "truck",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_truck_red_left_night-city_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "truck",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_truck_blue_right_night-city_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "truck",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_truck_blue_left_night-city_none_normal_plain_v0",
+      "tier": "scene",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "truck",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_truck_blue_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "truck",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_truck_blue_right_leaf-night-rain_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "truck",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_truck_red_right_leaf-night-rain_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "truck",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_truck_blue_left_leaf-night-rain_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "truck",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_truck_blue_right_leaf-night-rain_none_large_spots_v0",
+      "tier": "scene",
+      "identity": "truck",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "truck",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_red_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_blue_left_normal_spots_v0",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_red_left_normal_spots_v0",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_blue_right_normal_spots_v0",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_blue_left_normal_spots_v1",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_blue_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_blue_right_large_spots_v0",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_red_right_large_spots_v0",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_blue_left_large_spots_v0",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_blue_right_large_spots_v1",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_red_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_frog_red_left_day-meadow_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "frog",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_frog_blue_left_day-meadow_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "frog",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_frog_red_right_day-meadow_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "frog",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_frog_red_left_day-meadow_none_normal_plain_v0",
+      "tier": "scene",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "frog",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_frog_blue_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "frog",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_frog_red_right_night-city_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "frog",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_frog_blue_right_night-city_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "frog",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_frog_red_left_night-city_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "frog",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_frog_red_right_night-city_none_large_spots_v0",
+      "tier": "scene",
+      "identity": "frog",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "frog",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_bus_red_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "bus",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_bus_blue_left_normal_spots_v0",
+      "tier": "object",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "bus",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_bus_red_left_normal_spots_v0",
+      "tier": "object",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "bus",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_bus_blue_right_normal_spots_v0",
+      "tier": "object",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "bus",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_bus_blue_left_normal_spots_v1",
+      "tier": "object",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "bus",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_bus_blue_right_large_spots_v0",
+      "tier": "object",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "bus",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_bus_red_right_large_spots_v0",
+      "tier": "object",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "bus",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_bus_blue_left_large_spots_v0",
+      "tier": "object",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "bus",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_bus_blue_right_large_spots_v1",
+      "tier": "object",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "bus",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_bus_red_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "bus",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_bus_red_left_leaf-night-rain_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "bus",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_bus_blue_left_leaf-night-rain_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "bus",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_bus_red_right_leaf-night-rain_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "bus",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_bus_red_left_leaf-night-rain_none_normal_plain_v0",
+      "tier": "scene",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "bus",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_bus_red_right_day-meadow_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "bus",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_bus_blue_right_day-meadow_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "bus",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_bus_red_left_day-meadow_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "bus",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_bus_red_right_day-meadow_none_large_spots_v0",
+      "tier": "scene",
+      "identity": "bus",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "bus",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_turtle_red_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "turtle",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_turtle_red_left_large_plain_v0",
+      "tier": "object",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "turtle",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_turtle_blue_left_large_plain_v0",
+      "tier": "object",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "turtle",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_turtle_red_right_large_plain_v0",
+      "tier": "object",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "turtle",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_turtle_red_left_large_plain_v1",
+      "tier": "object",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "turtle",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_turtle_red_right_large_spots_v0",
+      "tier": "object",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "turtle",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_turtle_blue_right_large_spots_v0",
+      "tier": "object",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "turtle",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_turtle_red_left_large_spots_v0",
+      "tier": "object",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "turtle",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_turtle_red_right_large_spots_v1",
+      "tier": "object",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "turtle",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_turtle_red_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "turtle",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_turtle_blue_left_night-city_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "turtle",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_turtle_red_left_night-city_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "turtle",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_turtle_blue_right_night-city_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "turtle",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_turtle_blue_left_night-city_none_normal_plain_v0",
+      "tier": "scene",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "turtle",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_turtle_blue_right_leaf-night-rain_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "turtle",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_turtle_red_right_leaf-night-rain_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "turtle",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_turtle_blue_left_leaf-night-rain_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "turtle",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_turtle_blue_right_leaf-night-rain_none_large_spots_v0",
+      "tier": "scene",
+      "identity": "turtle",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "turtle",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_blue_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_red_left_large_plain_v0",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_blue_left_large_plain_v0",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_red_right_large_plain_v0",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_red_left_large_plain_v1",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_red_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_red_right_large_spots_v0",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_blue_right_large_spots_v0",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_red_left_large_spots_v0",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_red_right_large_spots_v1",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_blue_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_tractor_blue_left_day-meadow_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "tractor",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_tractor_red_left_day-meadow_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "tractor",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_tractor_blue_right_day-meadow_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "tractor",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_tractor_blue_left_day-meadow_none_normal_plain_v0",
+      "tier": "scene",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "tractor",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_tractor_red_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "tractor",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_tractor_blue_right_night-city_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "tractor",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_tractor_red_right_night-city_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "tractor",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_tractor_blue_left_night-city_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "tractor",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_tractor_blue_right_night-city_none_large_spots_v0",
+      "tier": "scene",
+      "identity": "tractor",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "tractor",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_blue_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_blue_left_normal_spots_v0",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_red_left_normal_spots_v0",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_blue_right_normal_spots_v0",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_blue_left_normal_spots_v1",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_red_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_blue_right_large_spots_v0",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_red_right_large_spots_v0",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_blue_left_large_spots_v0",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_blue_right_large_spots_v1",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_blue_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_rabbit_red_left_leaf-night-rain_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "rabbit",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_rabbit_blue_left_leaf-night-rain_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "rabbit",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_rabbit_red_right_leaf-night-rain_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "rabbit",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_rabbit_red_left_leaf-night-rain_none_normal_plain_v0",
+      "tier": "scene",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "rabbit",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_rabbit_red_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "rabbit",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_rabbit_red_right_day-meadow_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "rabbit",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_rabbit_blue_right_day-meadow_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "rabbit",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_rabbit_red_left_day-meadow_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "rabbit",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_rabbit_red_right_day-meadow_none_large_spots_v0",
+      "tier": "scene",
+      "identity": "rabbit",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "rabbit",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_van_blue_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "van",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_van_blue_left_normal_spots_v0",
+      "tier": "object",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "van",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_van_red_left_normal_spots_v0",
+      "tier": "object",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "van",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_van_blue_right_normal_spots_v0",
+      "tier": "object",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "van",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_van_blue_left_normal_spots_v1",
+      "tier": "object",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "van",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_van_blue_right_large_spots_v0",
+      "tier": "object",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "van",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_van_red_right_large_spots_v0",
+      "tier": "object",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "van",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_van_blue_left_large_spots_v0",
+      "tier": "object",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "van",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_van_blue_right_large_spots_v1",
+      "tier": "object",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "van",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_van_blue_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "van",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_van_red_left_night-city_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "van",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_van_blue_left_night-city_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "van",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_van_red_right_night-city_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "van",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_van_red_left_night-city_none_normal_plain_v0",
+      "tier": "scene",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "van",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "night-city",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_van_red_right_leaf-night-rain_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "van",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_van_blue_right_leaf-night-rain_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "van",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_van_red_left_leaf-night-rain_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "van",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_van_red_right_leaf-night-rain_none_large_spots_v0",
+      "tier": "scene",
+      "identity": "van",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "leaf-night-rain",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "van",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "leaf-night-rain",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_elephant_blue_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "elephant",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_elephant_red_left_large_plain_v0",
+      "tier": "object",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "elephant",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_elephant_blue_left_large_plain_v0",
+      "tier": "object",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "elephant",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_elephant_red_right_large_plain_v0",
+      "tier": "object",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "elephant",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_elephant_red_left_large_plain_v1",
+      "tier": "object",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "elephant",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "plain",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_elephant_red_right_large_spots_v0",
+      "tier": "object",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "elephant",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_elephant_blue_right_large_spots_v0",
+      "tier": "object",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "elephant",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_elephant_red_left_large_spots_v0",
+      "tier": "object",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "elephant",
+          "color": "red",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_elephant_red_right_large_spots_v1",
+      "tier": "object",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "elephant",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_elephant_blue_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "elephant",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_elephant_blue_left_day-meadow_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "elephant",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_elephant_red_left_day-meadow_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "elephant",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_elephant_blue_right_day-meadow_wings_normal_plain_v0",
+      "tier": "scene",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "wings",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "elephant",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "wings"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_elephant_blue_left_day-meadow_none_normal_plain_v0",
+      "tier": "scene",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "day-meadow",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "elephant",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0,
+          "context": "day-meadow",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_elephant_blue_right_night-city_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "elephant",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_elephant_red_right_night-city_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "elephant",
+          "color": "red",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_elephant_blue_left_night-city_balloons_large_spots_v0",
+      "tier": "scene",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "large",
+        "texture": "spots",
+        "element": "balloons",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "elephant",
+          "color": "blue",
+          "orientation": "left",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "balloons"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "S_elephant_blue_right_night-city_none_large_spots_v0",
+      "tier": "scene",
+      "identity": "elephant",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "large",
+        "texture": "spots",
+        "element": "none",
+        "context": "night-city",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "scene",
+        "params": {
+          "identity": "elephant",
+          "color": "blue",
+          "orientation": "right",
+          "size": "large",
+          "texture": "spots",
+          "variant": 0,
+          "context": "night-city",
+          "element": "none"
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_locomotive_blue_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "locomotive",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "locomotive",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_locomotive_red_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "locomotive",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "locomotive",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_locomotive_blue_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "locomotive",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "locomotive",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_locomotive_blue_right_normal_plain_v1",
+      "tier": "object",
+      "identity": "locomotive",
+      "features": {
+        "category": "vehicle",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "locomotive",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_snail_red_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "snail",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "snail",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_snail_blue_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "snail",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "snail",
+          "color": "blue",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_snail_red_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "snail",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "snail",
+          "color": "red",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_snail_red_left_normal_plain_v1",
+      "tier": "object",
+      "identity": "snail",
+      "features": {
+        "category": "animal",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "snail",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_locomotive_red_left_normal_plain_v0",
+      "tier": "object",
+      "identity": "locomotive",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "locomotive",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_locomotive_red_left_normal_plain_v1",
+      "tier": "object",
+      "identity": "locomotive",
+      "features": {
+        "category": "vehicle",
+        "color": "red",
+        "orientation": "left",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "locomotive",
+          "color": "red",
+          "orientation": "left",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_snail_blue_right_normal_plain_v0",
+      "tier": "object",
+      "identity": "snail",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v0"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "snail",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 0
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    },
+    {
+      "id": "O_snail_blue_right_normal_plain_v1",
+      "tier": "object",
+      "identity": "snail",
+      "features": {
+        "category": "animal",
+        "color": "blue",
+        "orientation": "right",
+        "size": "normal",
+        "texture": "plain",
+        "element": "none",
+        "context": "neutral",
+        "perspective": "side",
+        "shape": "v1"
+      },
+      "asset": {
+        "kind": "procedural",
+        "renderer": "object",
+        "params": {
+          "identity": "snail",
+          "color": "blue",
+          "orientation": "right",
+          "size": "normal",
+          "texture": "plain",
+          "variant": 1
+        }
+      },
+      "provenance": "procedural-placeholder",
+      "placeholder": true
+    }
+  ],
+  "calibration": [
+    "C_car_red_left",
+    "C_car_red_right",
+    "C_car_blue_left",
+    "C_car_blue_right",
+    "C_plane_red_left",
+    "C_plane_red_right",
+    "C_plane_blue_left",
+    "C_plane_blue_right",
+    "C_bird_red_left",
+    "C_bird_red_right",
+    "C_bird_blue_left",
+    "C_bird_blue_right",
+    "C_fish_red_left",
+    "C_fish_red_right",
+    "C_fish_blue_left",
+    "C_fish_blue_right"
+  ],
+  "experimental": [
+    {
+      "id": "M2_truck_L3_low",
+      "identity": "truck",
+      "set": "S1",
+      "level": 3,
+      "difficulty": "low",
+      "original": "O_truck_red_left_normal_plain_v0",
+      "target": "O_truck_red_left_large_plain_v0",
+      "assist": "O_truck_red_left_large_plain_v0",
+      "foils": [
+        {
+          "image": "O_truck_blue_left_large_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_truck_red_right_large_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_truck_red_left_large_plain_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_truck_L3_high",
+      "identity": "truck",
+      "set": "S1",
+      "level": 3,
+      "difficulty": "high",
+      "original": "O_truck_blue_right_normal_plain_v0",
+      "target": "O_truck_red_right_large_spots_v0",
+      "assist": "O_truck_red_right_large_spots_v0",
+      "foils": [
+        {
+          "image": "O_truck_blue_right_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_truck_red_left_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_truck_red_right_large_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "blue",
+          "to": "red",
+          "type": "property"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_truck_L4_low",
+      "identity": "truck",
+      "set": "S1",
+      "level": 4,
+      "difficulty": "low",
+      "original": "O_truck_red_right_normal_plain_v0",
+      "target": "S_truck_blue_left_night-city_wings_normal_plain_v0",
+      "assist": "S_truck_blue_left_night-city_wings_normal_plain_v0",
+      "foils": [
+        {
+          "image": "S_truck_red_left_night-city_wings_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_truck_blue_right_night-city_wings_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_truck_blue_left_night-city_none_normal_plain_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "red",
+          "to": "blue",
+          "type": "property"
+        },
+        {
+          "feature": "orientation",
+          "from": "right",
+          "to": "left",
+          "type": "spatial"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "wings",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "night-city",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_truck_L4_high",
+      "identity": "truck",
+      "set": "S1",
+      "level": 4,
+      "difficulty": "high",
+      "original": "O_truck_blue_left_normal_plain_v0",
+      "target": "S_truck_blue_right_leaf-night-rain_balloons_large_spots_v0",
+      "assist": "S_truck_blue_right_leaf-night-rain_balloons_large_spots_v0",
+      "foils": [
+        {
+          "image": "S_truck_red_right_leaf-night-rain_balloons_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_truck_blue_left_leaf-night-rain_balloons_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_truck_blue_right_leaf-night-rain_none_large_spots_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "orientation",
+          "from": "left",
+          "to": "right",
+          "type": "spatial"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "balloons",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "leaf-night-rain",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_frog_L3_low",
+      "identity": "frog",
+      "set": "S1",
+      "level": 3,
+      "difficulty": "low",
+      "original": "O_frog_red_right_normal_plain_v0",
+      "target": "O_frog_blue_left_normal_spots_v0",
+      "assist": "O_frog_blue_left_normal_spots_v0",
+      "foils": [
+        {
+          "image": "O_frog_red_left_normal_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_frog_blue_right_normal_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_frog_blue_left_normal_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "red",
+          "to": "blue",
+          "type": "property"
+        },
+        {
+          "feature": "orientation",
+          "from": "right",
+          "to": "left",
+          "type": "spatial"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_frog_L3_high",
+      "identity": "frog",
+      "set": "S1",
+      "level": 3,
+      "difficulty": "high",
+      "original": "O_frog_blue_left_normal_plain_v0",
+      "target": "O_frog_blue_right_large_spots_v0",
+      "assist": "O_frog_blue_right_large_spots_v0",
+      "foils": [
+        {
+          "image": "O_frog_red_right_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_frog_blue_left_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_frog_blue_right_large_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "orientation",
+          "from": "left",
+          "to": "right",
+          "type": "spatial"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_frog_L4_low",
+      "identity": "frog",
+      "set": "S1",
+      "level": 4,
+      "difficulty": "low",
+      "original": "O_frog_red_left_normal_plain_v0",
+      "target": "S_frog_red_left_day-meadow_wings_normal_plain_v0",
+      "assist": "S_frog_red_left_day-meadow_wings_normal_plain_v0",
+      "foils": [
+        {
+          "image": "S_frog_blue_left_day-meadow_wings_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_frog_red_right_day-meadow_wings_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_frog_red_left_day-meadow_none_normal_plain_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "wings",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "day-meadow",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_frog_L4_high",
+      "identity": "frog",
+      "set": "S1",
+      "level": 4,
+      "difficulty": "high",
+      "original": "O_frog_blue_right_normal_plain_v0",
+      "target": "S_frog_red_right_night-city_balloons_large_spots_v0",
+      "assist": "S_frog_red_right_night-city_balloons_large_spots_v0",
+      "foils": [
+        {
+          "image": "S_frog_blue_right_night-city_balloons_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_frog_red_left_night-city_balloons_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_frog_red_right_night-city_none_large_spots_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "blue",
+          "to": "red",
+          "type": "property"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "balloons",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "night-city",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_bus_L3_low",
+      "identity": "bus",
+      "set": "S2",
+      "level": 3,
+      "difficulty": "low",
+      "original": "O_bus_red_left_normal_plain_v0",
+      "target": "O_bus_blue_left_normal_spots_v0",
+      "assist": "O_bus_blue_left_normal_spots_v0",
+      "foils": [
+        {
+          "image": "O_bus_red_left_normal_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_bus_blue_right_normal_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_bus_blue_left_normal_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "red",
+          "to": "blue",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_bus_L3_high",
+      "identity": "bus",
+      "set": "S2",
+      "level": 3,
+      "difficulty": "high",
+      "original": "O_bus_red_left_normal_plain_v0",
+      "target": "O_bus_blue_right_large_spots_v0",
+      "assist": "O_bus_blue_right_large_spots_v0",
+      "foils": [
+        {
+          "image": "O_bus_red_right_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_bus_blue_left_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_bus_blue_right_large_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "red",
+          "to": "blue",
+          "type": "property"
+        },
+        {
+          "feature": "orientation",
+          "from": "left",
+          "to": "right",
+          "type": "spatial"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_bus_L4_low",
+      "identity": "bus",
+      "set": "S2",
+      "level": 4,
+      "difficulty": "low",
+      "original": "O_bus_red_right_normal_plain_v0",
+      "target": "S_bus_red_left_leaf-night-rain_wings_normal_plain_v0",
+      "assist": "S_bus_red_left_leaf-night-rain_wings_normal_plain_v0",
+      "foils": [
+        {
+          "image": "S_bus_blue_left_leaf-night-rain_wings_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_bus_red_right_leaf-night-rain_wings_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_bus_red_left_leaf-night-rain_none_normal_plain_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "orientation",
+          "from": "right",
+          "to": "left",
+          "type": "spatial"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "wings",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "leaf-night-rain",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_bus_L4_high",
+      "identity": "bus",
+      "set": "S2",
+      "level": 4,
+      "difficulty": "high",
+      "original": "O_bus_red_right_normal_plain_v0",
+      "target": "S_bus_red_right_day-meadow_balloons_large_spots_v0",
+      "assist": "S_bus_red_right_day-meadow_balloons_large_spots_v0",
+      "foils": [
+        {
+          "image": "S_bus_blue_right_day-meadow_balloons_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_bus_red_left_day-meadow_balloons_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_bus_red_right_day-meadow_none_large_spots_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "balloons",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "day-meadow",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_turtle_L3_low",
+      "identity": "turtle",
+      "set": "S2",
+      "level": 3,
+      "difficulty": "low",
+      "original": "O_turtle_red_right_normal_plain_v0",
+      "target": "O_turtle_red_left_large_plain_v0",
+      "assist": "O_turtle_red_left_large_plain_v0",
+      "foils": [
+        {
+          "image": "O_turtle_blue_left_large_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_turtle_red_right_large_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_turtle_red_left_large_plain_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "orientation",
+          "from": "right",
+          "to": "left",
+          "type": "spatial"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_turtle_L3_high",
+      "identity": "turtle",
+      "set": "S2",
+      "level": 3,
+      "difficulty": "high",
+      "original": "O_turtle_red_right_normal_plain_v0",
+      "target": "O_turtle_red_right_large_spots_v0",
+      "assist": "O_turtle_red_right_large_spots_v0",
+      "foils": [
+        {
+          "image": "O_turtle_blue_right_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_turtle_red_left_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_turtle_red_right_large_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_turtle_L4_low",
+      "identity": "turtle",
+      "set": "S2",
+      "level": 4,
+      "difficulty": "low",
+      "original": "O_turtle_red_left_normal_plain_v0",
+      "target": "S_turtle_blue_left_night-city_wings_normal_plain_v0",
+      "assist": "S_turtle_blue_left_night-city_wings_normal_plain_v0",
+      "foils": [
+        {
+          "image": "S_turtle_red_left_night-city_wings_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_turtle_blue_right_night-city_wings_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_turtle_blue_left_night-city_none_normal_plain_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "red",
+          "to": "blue",
+          "type": "property"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "wings",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "night-city",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_turtle_L4_high",
+      "identity": "turtle",
+      "set": "S2",
+      "level": 4,
+      "difficulty": "high",
+      "original": "O_turtle_red_left_normal_plain_v0",
+      "target": "S_turtle_blue_right_leaf-night-rain_balloons_large_spots_v0",
+      "assist": "S_turtle_blue_right_leaf-night-rain_balloons_large_spots_v0",
+      "foils": [
+        {
+          "image": "S_turtle_red_right_leaf-night-rain_balloons_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_turtle_blue_left_leaf-night-rain_balloons_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_turtle_blue_right_leaf-night-rain_none_large_spots_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "red",
+          "to": "blue",
+          "type": "property"
+        },
+        {
+          "feature": "orientation",
+          "from": "left",
+          "to": "right",
+          "type": "spatial"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "balloons",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "leaf-night-rain",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_tractor_L3_low",
+      "identity": "tractor",
+      "set": "S3",
+      "level": 3,
+      "difficulty": "low",
+      "original": "O_tractor_blue_right_normal_plain_v0",
+      "target": "O_tractor_red_left_large_plain_v0",
+      "assist": "O_tractor_red_left_large_plain_v0",
+      "foils": [
+        {
+          "image": "O_tractor_blue_left_large_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_tractor_red_right_large_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_tractor_red_left_large_plain_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "blue",
+          "to": "red",
+          "type": "property"
+        },
+        {
+          "feature": "orientation",
+          "from": "right",
+          "to": "left",
+          "type": "spatial"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_tractor_L3_high",
+      "identity": "tractor",
+      "set": "S3",
+      "level": 3,
+      "difficulty": "high",
+      "original": "O_tractor_red_left_normal_plain_v0",
+      "target": "O_tractor_red_right_large_spots_v0",
+      "assist": "O_tractor_red_right_large_spots_v0",
+      "foils": [
+        {
+          "image": "O_tractor_blue_right_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_tractor_red_left_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_tractor_red_right_large_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "orientation",
+          "from": "left",
+          "to": "right",
+          "type": "spatial"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_tractor_L4_low",
+      "identity": "tractor",
+      "set": "S3",
+      "level": 4,
+      "difficulty": "low",
+      "original": "O_tractor_blue_left_normal_plain_v0",
+      "target": "S_tractor_blue_left_day-meadow_wings_normal_plain_v0",
+      "assist": "S_tractor_blue_left_day-meadow_wings_normal_plain_v0",
+      "foils": [
+        {
+          "image": "S_tractor_red_left_day-meadow_wings_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_tractor_blue_right_day-meadow_wings_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_tractor_blue_left_day-meadow_none_normal_plain_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "wings",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "day-meadow",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_tractor_L4_high",
+      "identity": "tractor",
+      "set": "S3",
+      "level": 4,
+      "difficulty": "high",
+      "original": "O_tractor_red_right_normal_plain_v0",
+      "target": "S_tractor_blue_right_night-city_balloons_large_spots_v0",
+      "assist": "S_tractor_blue_right_night-city_balloons_large_spots_v0",
+      "foils": [
+        {
+          "image": "S_tractor_red_right_night-city_balloons_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_tractor_blue_left_night-city_balloons_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_tractor_blue_right_night-city_none_large_spots_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "red",
+          "to": "blue",
+          "type": "property"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "balloons",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "night-city",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_rabbit_L3_low",
+      "identity": "rabbit",
+      "set": "S3",
+      "level": 3,
+      "difficulty": "low",
+      "original": "O_rabbit_blue_left_normal_plain_v0",
+      "target": "O_rabbit_blue_left_normal_spots_v0",
+      "assist": "O_rabbit_blue_left_normal_spots_v0",
+      "foils": [
+        {
+          "image": "O_rabbit_red_left_normal_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_rabbit_blue_right_normal_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_rabbit_blue_left_normal_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_rabbit_L3_high",
+      "identity": "rabbit",
+      "set": "S3",
+      "level": 3,
+      "difficulty": "high",
+      "original": "O_rabbit_red_right_normal_plain_v0",
+      "target": "O_rabbit_blue_right_large_spots_v0",
+      "assist": "O_rabbit_blue_right_large_spots_v0",
+      "foils": [
+        {
+          "image": "O_rabbit_red_right_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_rabbit_blue_left_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_rabbit_blue_right_large_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "red",
+          "to": "blue",
+          "type": "property"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_rabbit_L4_low",
+      "identity": "rabbit",
+      "set": "S3",
+      "level": 4,
+      "difficulty": "low",
+      "original": "O_rabbit_blue_right_normal_plain_v0",
+      "target": "S_rabbit_red_left_leaf-night-rain_wings_normal_plain_v0",
+      "assist": "S_rabbit_red_left_leaf-night-rain_wings_normal_plain_v0",
+      "foils": [
+        {
+          "image": "S_rabbit_blue_left_leaf-night-rain_wings_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_rabbit_red_right_leaf-night-rain_wings_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_rabbit_red_left_leaf-night-rain_none_normal_plain_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "blue",
+          "to": "red",
+          "type": "property"
+        },
+        {
+          "feature": "orientation",
+          "from": "right",
+          "to": "left",
+          "type": "spatial"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "wings",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "leaf-night-rain",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_rabbit_L4_high",
+      "identity": "rabbit",
+      "set": "S3",
+      "level": 4,
+      "difficulty": "high",
+      "original": "O_rabbit_red_left_normal_plain_v0",
+      "target": "S_rabbit_red_right_day-meadow_balloons_large_spots_v0",
+      "assist": "S_rabbit_red_right_day-meadow_balloons_large_spots_v0",
+      "foils": [
+        {
+          "image": "S_rabbit_blue_right_day-meadow_balloons_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_rabbit_red_left_day-meadow_balloons_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_rabbit_red_right_day-meadow_none_large_spots_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "orientation",
+          "from": "left",
+          "to": "right",
+          "type": "spatial"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "balloons",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "day-meadow",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_van_L3_low",
+      "identity": "van",
+      "set": "S4",
+      "level": 3,
+      "difficulty": "low",
+      "original": "O_van_blue_right_normal_plain_v0",
+      "target": "O_van_blue_left_normal_spots_v0",
+      "assist": "O_van_blue_left_normal_spots_v0",
+      "foils": [
+        {
+          "image": "O_van_red_left_normal_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_van_blue_right_normal_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_van_blue_left_normal_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "orientation",
+          "from": "right",
+          "to": "left",
+          "type": "spatial"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_van_L3_high",
+      "identity": "van",
+      "set": "S4",
+      "level": 3,
+      "difficulty": "high",
+      "original": "O_van_blue_right_normal_plain_v0",
+      "target": "O_van_blue_right_large_spots_v0",
+      "assist": "O_van_blue_right_large_spots_v0",
+      "foils": [
+        {
+          "image": "O_van_red_right_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_van_blue_left_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_van_blue_right_large_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_van_L4_low",
+      "identity": "van",
+      "set": "S4",
+      "level": 4,
+      "difficulty": "low",
+      "original": "O_van_blue_left_normal_plain_v0",
+      "target": "S_van_red_left_night-city_wings_normal_plain_v0",
+      "assist": "S_van_red_left_night-city_wings_normal_plain_v0",
+      "foils": [
+        {
+          "image": "S_van_blue_left_night-city_wings_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_van_red_right_night-city_wings_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_van_red_left_night-city_none_normal_plain_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "blue",
+          "to": "red",
+          "type": "property"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "wings",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "night-city",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_van_L4_high",
+      "identity": "van",
+      "set": "S4",
+      "level": 4,
+      "difficulty": "high",
+      "original": "O_van_blue_left_normal_plain_v0",
+      "target": "S_van_red_right_leaf-night-rain_balloons_large_spots_v0",
+      "assist": "S_van_red_right_leaf-night-rain_balloons_large_spots_v0",
+      "foils": [
+        {
+          "image": "S_van_blue_right_leaf-night-rain_balloons_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_van_red_left_leaf-night-rain_balloons_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_van_red_right_leaf-night-rain_none_large_spots_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "blue",
+          "to": "red",
+          "type": "property"
+        },
+        {
+          "feature": "orientation",
+          "from": "left",
+          "to": "right",
+          "type": "spatial"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "balloons",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "leaf-night-rain",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_elephant_L3_low",
+      "identity": "elephant",
+      "set": "S4",
+      "level": 3,
+      "difficulty": "low",
+      "original": "O_elephant_blue_left_normal_plain_v0",
+      "target": "O_elephant_red_left_large_plain_v0",
+      "assist": "O_elephant_red_left_large_plain_v0",
+      "foils": [
+        {
+          "image": "O_elephant_blue_left_large_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_elephant_red_right_large_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_elephant_red_left_large_plain_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "blue",
+          "to": "red",
+          "type": "property"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_elephant_L3_high",
+      "identity": "elephant",
+      "set": "S4",
+      "level": 3,
+      "difficulty": "high",
+      "original": "O_elephant_blue_left_normal_plain_v0",
+      "target": "O_elephant_red_right_large_spots_v0",
+      "assist": "O_elephant_red_right_large_spots_v0",
+      "foils": [
+        {
+          "image": "O_elephant_blue_right_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_elephant_red_left_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_elephant_red_right_large_spots_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "color",
+          "from": "blue",
+          "to": "red",
+          "type": "property"
+        },
+        {
+          "feature": "orientation",
+          "from": "left",
+          "to": "right",
+          "type": "spatial"
+        },
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        }
+      ],
+      "changes": {
+        "color": true,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_elephant_L4_low",
+      "identity": "elephant",
+      "set": "S4",
+      "level": 4,
+      "difficulty": "low",
+      "original": "O_elephant_blue_right_normal_plain_v0",
+      "target": "S_elephant_blue_left_day-meadow_wings_normal_plain_v0",
+      "assist": "S_elephant_blue_left_day-meadow_wings_normal_plain_v0",
+      "foils": [
+        {
+          "image": "S_elephant_red_left_day-meadow_wings_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_elephant_blue_right_day-meadow_wings_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_elephant_blue_left_day-meadow_none_normal_plain_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "orientation",
+          "from": "right",
+          "to": "left",
+          "type": "spatial"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "wings",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "day-meadow",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": true
+      }
+    },
+    {
+      "id": "M2_elephant_L4_high",
+      "identity": "elephant",
+      "set": "S4",
+      "level": 4,
+      "difficulty": "high",
+      "original": "O_elephant_blue_right_normal_plain_v0",
+      "target": "S_elephant_blue_right_night-city_balloons_large_spots_v0",
+      "assist": "S_elephant_blue_right_night-city_balloons_large_spots_v0",
+      "foils": [
+        {
+          "image": "S_elephant_red_right_night-city_balloons_large_spots_v0",
+          "kind": "color"
+        },
+        {
+          "image": "S_elephant_blue_left_night-city_balloons_large_spots_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "S_elephant_blue_right_night-city_none_large_spots_v0",
+          "kind": "constraint"
+        }
+      ],
+      "transformations": [
+        {
+          "feature": "size",
+          "from": "normal",
+          "to": "large",
+          "type": "property"
+        },
+        {
+          "feature": "texture",
+          "from": "plain",
+          "to": "spots",
+          "type": "property"
+        },
+        {
+          "feature": "element",
+          "from": "none",
+          "to": "balloons",
+          "type": "composition"
+        },
+        {
+          "feature": "context",
+          "from": "neutral",
+          "to": "night-city",
+          "type": "context"
+        }
+      ],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_locomotive_L2_1",
+      "identity": "locomotive",
+      "set": "bridge",
+      "level": 2,
+      "difficulty": "low",
+      "original": "O_locomotive_blue_right_normal_plain_v0",
+      "target": "O_locomotive_blue_right_normal_plain_v0",
+      "assist": "O_locomotive_blue_right_normal_plain_v0",
+      "foils": [
+        {
+          "image": "O_locomotive_red_right_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_locomotive_blue_left_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_locomotive_blue_right_normal_plain_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_snail_L2_1",
+      "identity": "snail",
+      "set": "bridge",
+      "level": 2,
+      "difficulty": "low",
+      "original": "O_snail_red_left_normal_plain_v0",
+      "target": "O_snail_red_left_normal_plain_v0",
+      "assist": "O_snail_red_left_normal_plain_v0",
+      "foils": [
+        {
+          "image": "O_snail_blue_left_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_snail_red_right_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_snail_red_left_normal_plain_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_locomotive_L2_2",
+      "identity": "locomotive",
+      "set": "bridge",
+      "level": 2,
+      "difficulty": "low",
+      "original": "O_locomotive_red_left_normal_plain_v0",
+      "target": "O_locomotive_red_left_normal_plain_v0",
+      "assist": "O_locomotive_red_left_normal_plain_v0",
+      "foils": [
+        {
+          "image": "O_locomotive_blue_left_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_locomotive_red_right_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_locomotive_red_left_normal_plain_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    },
+    {
+      "id": "M2_snail_L2_2",
+      "identity": "snail",
+      "set": "bridge",
+      "level": 2,
+      "difficulty": "low",
+      "original": "O_snail_blue_right_normal_plain_v0",
+      "target": "O_snail_blue_right_normal_plain_v0",
+      "assist": "O_snail_blue_right_normal_plain_v0",
+      "foils": [
+        {
+          "image": "O_snail_red_right_normal_plain_v0",
+          "kind": "color"
+        },
+        {
+          "image": "O_snail_blue_left_normal_plain_v0",
+          "kind": "orientation"
+        },
+        {
+          "image": "O_snail_blue_right_normal_plain_v1",
+          "kind": "identity"
+        }
+      ],
+      "transformations": [],
+      "changes": {
+        "color": false,
+        "orientation": false
+      }
+    }
+  ],
+  "localizer": [
+    "O_truck_red_left_large_plain_v0",
+    "O_truck_red_right_large_spots_v0",
+    "S_truck_blue_left_night-city_wings_normal_plain_v0",
+    "S_truck_blue_right_leaf-night-rain_balloons_large_spots_v0",
+    "O_frog_blue_left_normal_spots_v0",
+    "O_frog_blue_right_large_spots_v0",
+    "S_frog_red_left_day-meadow_wings_normal_plain_v0",
+    "S_frog_red_right_night-city_balloons_large_spots_v0",
+    "O_bus_blue_left_normal_spots_v0",
+    "O_bus_blue_right_large_spots_v0",
+    "S_bus_red_left_leaf-night-rain_wings_normal_plain_v0",
+    "S_bus_red_right_day-meadow_balloons_large_spots_v0",
+    "O_turtle_red_left_large_plain_v0",
+    "O_turtle_red_right_large_spots_v0",
+    "S_turtle_blue_left_night-city_wings_normal_plain_v0",
+    "S_turtle_blue_right_leaf-night-rain_balloons_large_spots_v0",
+    "O_tractor_red_left_large_plain_v0",
+    "O_tractor_red_right_large_spots_v0",
+    "S_tractor_blue_left_day-meadow_wings_normal_plain_v0",
+    "S_tractor_blue_right_night-city_balloons_large_spots_v0",
+    "O_rabbit_blue_left_normal_spots_v0",
+    "O_rabbit_blue_right_large_spots_v0",
+    "S_rabbit_red_left_leaf-night-rain_wings_normal_plain_v0",
+    "S_rabbit_red_right_day-meadow_balloons_large_spots_v0",
+    "O_van_blue_left_normal_spots_v0",
+    "O_van_blue_right_large_spots_v0",
+    "S_van_red_left_night-city_wings_normal_plain_v0",
+    "S_van_red_right_leaf-night-rain_balloons_large_spots_v0",
+    "O_elephant_red_left_large_plain_v0",
+    "O_elephant_red_right_large_spots_v0",
+    "S_elephant_blue_left_day-meadow_wings_normal_plain_v0",
+    "S_elephant_blue_right_night-city_balloons_large_spots_v0"
+  ]
+}
