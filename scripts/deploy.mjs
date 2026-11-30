@@ -3,7 +3,7 @@
 // dist/ is a throwaway repository: its history is replaced on every deploy.
 
 import { execSync } from 'node:child_process';
-import { writeFileSync } from 'node:fs';
+import { rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -16,9 +16,11 @@ const remote = read('git remote get-url origin');
 const sha = read('git rev-parse --short HEAD');
 
 run('npm run build');
+rmSync(resolve(dist, '.git'), { recursive: true, force: true });
 writeFileSync(resolve(dist, '.nojekyll'), '');
 run('git init -q -b gh-pages', dist);
 run('git add -A', dist);
 run(`git commit -q -m "Deploy ${sha}"`, dist);
-run(`git push -f ${remote} gh-pages`, dist);
+// Credentials from the GitHub CLI for this push only (no change to the global git config).
+run(`git -c credential.helper= -c "credential.helper=!gh auth git-credential" push -f ${remote} gh-pages`, dist);
 console.log(`\nPublicado ${sha} en gh-pages.`);
